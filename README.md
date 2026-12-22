@@ -11,8 +11,6 @@ Web app (PWA) para consultar las Reglas Oficiales FIBA 2026 (v1.1) y las Interpr
 
 `index.html` tiene que quedar en la raíz del repositorio, no dentro de otra carpeta.
 
-(`.nojekyll` es un archivo oculto y opcional: si tu computadora no lo muestra, no pasa nada).
-
 ## Instalarla en el celular
 
 - **Android (Chrome):** abre la página y toca **Instalar la app** (o menú ⋮ → *Instalar app* / *Añadir a pantalla principal*).

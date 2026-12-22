@@ -1,7 +1,7 @@
 /* Service worker: guarda la app para que funcione sin conexión.
    tools/build.py completa la versión y la lista; al publicar archivos nuevos se actualiza solo. */
 const PREFIX = "consultas-fiba-";
-const CACHE = PREFIX + "0fef037906";
+const CACHE = PREFIX + "3258d9750a";
 const FILES = ["index.html", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-192.png", "icons/maskable-512.png"];
 
 self.addEventListener("install", (event) => {
